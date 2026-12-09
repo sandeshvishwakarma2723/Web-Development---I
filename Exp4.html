@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Form</title>
+</head>
+<body>
+
+    <h1>Student Information</h1>
+
+    <h2>Student Details Table</h2>
+
+    <table border="1">
+        <tr>
+            <th>Roll No.</th>
+            <th>Name</th>
+            <th>Course</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Rahul</td>
+            <td>BCA</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Amit</td>
+            <td>BCA</td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Rohit</td>
+            <td>BCA</td>
+        </tr>
+    </table>
+
+    <h2>Contact Form</h2>
+
+    <form>
+        <label>Full Name:</label>
+        <input type="text" name="name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password">
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+
+        <label>Course:</label>
+        <select name="course">
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>B.Tech</option>
+            <option>MCA</option>
+        </select>
+        <br><br>
+
+        <label>Message:</label>
+        <br>
+        <textarea rows="5" cols="30"></textarea>
+        <br><br>
+
+        <input type="checkbox" required>
+        I agree to the terms and conditions.
+        <br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
